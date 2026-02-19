@@ -1,0 +1,43 @@
+[0m16:53:39.069790 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111805b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1133ae670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1133ae490>]}
+
+
+============================== 16:53:39.073340 | 353cb4a6-57be-4b0b-a663-0bc48490d77b ==============================
+[0m16:53:39.073340 [info ] [MainThread]: Running with dbt=1.10.19
+[0m16:53:39.073763 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'empty': 'None', 'log_path': 'logs', 'invocation_command': 'dbt init dbt_project', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'use_colors': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'static_parser': 'True', 'profiles_dir': '/Users/alinavab/.dbt', 'debug': 'False', 'log_format': 'default', 'log_cache_events': 'False', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'quiet': 'False'}
+[0m16:53:39.081878 [info ] [MainThread]: Creating dbt configuration folder at /Users/alinavab/.dbt
+[0m16:53:39.082593 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m16:53:39.344726 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.32284382, "process_in_blocks": "0", "process_kernel_time": 0.10891, "process_mem_max_rss": "96731136", "process_out_blocks": "0", "process_user_time": 0.798846}
+[0m16:53:39.345394 [debug] [MainThread]: Command `dbt init` succeeded at 16:53:39.345276 after 0.32 seconds
+[0m16:53:39.345814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111805b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113385ca0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113385bb0>]}
+[0m16:53:39.346247 [debug] [MainThread]: Flushing usage events
+[0m16:53:39.636884 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:54:22.586565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103ae7b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104b65880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104b656a0>]}
+
+
+============================== 16:54:22.589685 | 8aa10b80-ed85-410d-afcf-e54d7d11ef24 ==============================
+[0m16:54:22.589685 [info ] [MainThread]: Running with dbt=1.10.19
+[0m16:54:22.590108 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'indirect_selection': 'eager', 'profiles_dir': '/Users/alinavab/.dbt', 'partial_parse': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'log_path': 'logs', 'introspect': 'True', 'cache_selected_only': 'False', 'debug': 'False', 'fail_fast': 'False', 'target_path': 'None', 'invocation_command': 'dbt init dbt_project', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_colors': 'True', 'version_check': 'True', 'empty': 'None', 'write_json': 'True', 'quiet': 'False', 'log_cache_events': 'False'}
+[0m16:54:22.598838 [debug] [MainThread]: Starter project path: /Users/alinavab/Desktop/Project_Fere/analytics-warehouse/venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m16:54:22.607622 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:54:22.608003 [info ] [MainThread]: Setting up your profile.
+[0m16:57:23.036561 [info ] [MainThread]: Profile dbt_project written to /Users/alinavab/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:57:23.046304 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 180.50198, "process_in_blocks": "0", "process_kernel_time": 0.154322, "process_mem_max_rss": "97763328", "process_out_blocks": "0", "process_user_time": 0.82531}
+[0m16:57:23.047980 [debug] [MainThread]: Command `dbt init` succeeded at 16:57:23.047740 after 180.51 seconds
+[0m16:57:23.049551 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103ae7b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104b04400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104b25df0>]}
+[0m16:57:23.051011 [debug] [MainThread]: Flushing usage events
+[0m16:57:23.372768 [debug] [MainThread]: An error was encountered while trying to flush usage events
